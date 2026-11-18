@@ -50,7 +50,7 @@ spec:
       syncPolicy:
         automated:
           prune: true    # Delete resources no longer in the repo
-          selfHeal: true # Reconcile if cluster drifts from git
+          selfHeal: false # Do not reconcile if cluster drifts from git
         
         syncOptions:
           - CreateNamespace=true
